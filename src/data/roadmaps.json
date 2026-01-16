@@ -1,0 +1,189 @@
+[
+  {
+    "id": "frontend-master",
+    "title": "Frontend Developer",
+    "description": "The path to becoming a UI wizard.",
+    "nodes": [
+      {
+        "id": "html",
+        "title": "HTML5",
+        "description": "The structural foundation of the web.",
+        "category": "core",
+        "position": { "x": 1200, "y": 100 },
+        "dependencies": [],
+        "status": "unlocked",
+        "validation": {
+           "files": ["index.html"],
+           "content_search": "<!DOCTYPE html>"
+        }
+      },
+      {
+        "id": "css",
+        "title": "CSS3",
+        "description": "Styling and layout mastery.",
+        "category": "core",
+        "position": { "x": 900, "y": 300 },
+        "dependencies": ["html"],
+        "status": "locked",
+        "validation": {
+           "extensions": [".css"]
+        }
+      },
+      {
+        "id": "javascript",
+        "title": "JavaScript",
+        "description": "Dynamic logic and interactions.",
+        "category": "core",
+        "position": { "x": 1500, "y": 300 },
+        "dependencies": ["html"],
+        "status": "locked",
+        "validation": {
+           "extensions": [".js", ".ts"]
+        }
+      },
+      {
+        "id": "git",
+        "title": "Git & GitHub",
+        "description": "Version control mastery.",
+        "category": "tool",
+        "position": { "x": 600, "y": 300 },
+        "dependencies": ["html"],
+        "status": "locked",
+        "validation": { "files": [".gitignore"] }
+      },
+      {
+        "id": "tailwind",
+        "title": "Tailwind CSS",
+        "description": "Utility-first styling.",
+        "category": "styling",
+        "position": { "x": 900, "y": 500 },
+        "dependencies": ["css"],
+        "status": "unlocked",
+        "validation": { "files": ["tailwind.config.js"] }
+      },
+      {
+        "id": "react",
+        "title": "React.js",
+        "description": "Component-based UI library.",
+        "category": "framework",
+        "position": { "x": 1500, "y": 500 },
+        "dependencies": ["javascript", "css"],
+        "status": "locked",
+        "validation": { "files": ["package.json"], "content_search": "react" }
+      },
+      {
+        "id": "typescript",
+        "title": "TypeScript",
+        "description": "Type-safe JavaScript.",
+        "category": "language",
+        "position": { "x": 1800, "y": 500 },
+        "dependencies": ["javascript"],
+        "status": "locked",
+        "validation": { "files": ["tsconfig.json"] }
+      },
+      {
+        "id": "nextjs",
+        "title": "Next.js",
+        "description": "The React Framework.",
+        "category": "framework",
+        "position": { "x": 1500, "y": 700 },
+        "dependencies": ["react"],
+        "status": "locked",
+        "validation": { "files": ["next.config.js"] }
+      },
+      {
+        "id": "api",
+        "title": "Fetch API",
+        "description": "Talking to servers.",
+        "category": "network",
+        "position": { "x": 1800, "y": 300 },
+        "dependencies": ["javascript"],
+        "status": "locked"
+      }
+    ]
+  },
+  {
+    "id": "backend-dev",
+    "title": "Backend Developer",
+    "description": "Architect server-side systems, databases, and APIs.",
+    "nodes": [
+      {
+        "id": "python",
+        "title": "Python",
+        "description": "Versatile language for backend and data.",
+        "category": "language",
+        "position": { "x": 1200, "y": 100 },
+        "status": "unlocked",
+        "dependencies": [],
+        "validation": { "extensions": [".py"] }
+      },
+      {
+        "id": "sql",
+        "title": "SQL / Database",
+        "description": "Master relational databases.",
+        "category": "database",
+        "position": { "x": 900, "y": 300 },
+        "status": "locked",
+        "dependencies": ["python"],
+        "validation": { "extensions": [".sql"] }
+      },
+      {
+        "id": "node",
+        "title": "Node.js",
+        "description": "JavaScript on the server.",
+        "category": "runtime",
+        "position": { "x": 1500, "y": 300 },
+        "status": "locked",
+        "dependencies": ["python"],
+        "validation": { "files": ["package.json"] }
+      },
+      {
+        "id": "api-design",
+        "title": "REST API Design",
+        "description": "Build scalable APIs.",
+        "category": "architecture",
+        "position": { "x": 1200, "y": 500 },
+        "status": "locked",
+        "dependencies": ["sql", "node"],
+        "validation": { "content_search": "GET" }
+      }
+    ]
+  },
+  {
+    "id": "devops",
+    "title": "DevOps Engineer",
+    "description": "Bridge development and operations with CI/CD and Cloud.",
+    "nodes": [
+      {
+        "id": "linux",
+        "title": "Linux Basics",
+        "description": "Command line mastery.",
+        "category": "os",
+        "position": { "x": 1200, "y": 100 },
+        "status": "unlocked",
+        "dependencies": [],
+        "validation": { "extensions": [".sh"] }
+      },
+      {
+        "id": "docker",
+        "title": "Docker",
+        "description": "Containerization standard.",
+        "category": "container",
+        "position": { "x": 900, "y": 300 },
+        "status": "locked",
+        "dependencies": ["linux"],
+        "validation": { "files": ["Dockerfile"] }
+      },
+      {
+        "id": "aws",
+        "title": "AWS / Cloud",
+        "description": "Cloud infrastructure.",
+        "category": "cloud",
+        "position": { "x": 1500, "y": 300 },
+        "status": "locked",
+        "dependencies": ["linux"],
+        "validation": { "files": ["aws-config"] }
+      }
+    ]
+  }
+]
